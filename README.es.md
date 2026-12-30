@@ -8,7 +8,11 @@ Reporte interactivo de **Inteligencia de Negocios (BI)** desarrollado en **Power
 
 ## Vista previa del proyecto
 
-*(Reemplaza estas rutas cuando subas tus capturas de pantalla a la carpeta `assets/`)*
+[assets/01_exec_dashboard.png]
+[assets/02_map.png]
+[assets/03_product_detail.png]
+[assets/04_customer_detail.png]
+[assets/05_data_model.png]
 
 ### Dashboard Ejecutivo (`Exec Dashboard`)
 
