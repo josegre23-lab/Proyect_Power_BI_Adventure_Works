@@ -8,23 +8,20 @@ Reporte interactivo de **Inteligencia de Negocios (BI)** desarrollado en **Power
 
 ## Vista previa del proyecto
 
-[assets/01_exec_dashboard.png]
-[assets/02_map.png]
-[assets/03_product_detail.png]
-[assets/04_customer_detail.png]
-[assets/05_data_model.png]
+### Dashboard Ejecutivo
+![](assets/01_exec_dashboard.png)
 
-### Dashboard Ejecutivo (`Exec Dashboard`)
+### Distribución Geográfica (Azure Maps)
+![](assets/02_map.png)
 
+### Detalle de Producto (Drillthrough & Price Simulation)
+![](assets/03_product_detail.png)
 
-### Distribución Geográfica (`Map` — Azure Maps)
+### Detalle de Cliente
+![](assets/04_customer_detail.png)
 
-
-### Detalle de Producto (`Product Detail` — Drillthrough)
-
-
-### Detalle de Clientes (`Customer Detail`)
-
+### Modelo de Datos (Esquema Estrella)
+![](assets/05_data_model.png)
 
 ---
 

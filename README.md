@@ -8,23 +8,20 @@ Interactive end-to-end **Business Intelligence** report built in **Power BI Desk
 
 ## Project Preview
 
-[assets/01_exec_dashboard.png]
-[assets/02_map.png]
-[assets/03_product_detail.png]
-[assets/04_customer_detail.png]
-[assets/05_data_model.png]
-
 ### Executive Dashboard
-
+![](assets/01_exec_dashboard.png)
 
 ### Geographic Distribution (Azure Maps)
-
+![](assets/02_map.png)
 
 ### Product Detail (Drillthrough & Price Simulation)
-
+![](assets/03_product_detail.png)
 
 ### Customer Detail
+![](assets/04_customer_detail.png)
 
+### Data Model (Star Schema)
+![](assets/05_data_model.png)
 
 ---
 
